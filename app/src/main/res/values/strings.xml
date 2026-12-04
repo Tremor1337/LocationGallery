@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LocationGalleryApp</string>
+
+    <string name="title">Title</string>
+    <string name="subtitle">Subtitle</string>
+    <string name="date">Date</string>
+
+
+</resources>
